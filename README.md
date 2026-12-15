@@ -12,12 +12,12 @@ Photos of the map on a Garmin Fenix.
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="images/watch-overview.png" width="300" alt="Zoomed out around Beit Oren, Mount Carmel"><br>Zoomed out around Beit Oren, Mount Carmel</td>
+<td align="center" width="50%"><img src="images/watch-overview.png" width="300" alt="Zoomed out around Beit Oren, Mount Carmel. The wide purple line is the Israel National Trail."><br>Zoomed out around Beit Oren, Mount Carmel. The wide purple line is the Israel National Trail.</td>
 <td align="center" width="50%"><img src="images/watch-haifa.png" width="300" alt="Haifa Wadis Trail, with water and toilet symbols"><br>Haifa Wadis Trail, with water and toilet symbols</td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="images/watch-long-distance.png" width="300" alt="A long-distance route in purple with a marked blue trail"><br>A long-distance route in purple with a marked blue trail</td>
-<td align="center" width="50%"><img src="images/watch-singles.png" width="300" alt="Marked trails and dashed singletracks"><br>Marked trails and dashed singletracks</td>
+<td align="center" width="50%"><img src="images/watch-long-distance.png" width="300" alt="The Israel National Trail in purple, with a marked blue trail. The dashed lines are singletracks."><br>The Israel National Trail in purple, with a marked blue trail. The dashed lines are singletracks.</td>
+<td align="center" width="50%"><img src="images/watch-singles.png" width="300" alt="Marked trails as solid lines, singletracks as dashed lines"><br>Marked trails as solid lines, singletracks as dashed lines</td>
 </tr>
 </table>
 
@@ -26,8 +26,8 @@ Photos of the map on a Garmin Fenix.
 | On the map | Meaning |
 |---|---|
 | <img src="images/line-trail.svg" width="120" alt="Red line"> | Marked hiking trail, in its trail colour |
-| <img src="images/line-israel-trail.svg" width="120" alt="Magenta line with a black edge"> | Israel National Trail |
-| <img src="images/line-long-distance.svg" width="120" alt="Wide purple line with a black edge"> | Other long-distance route, in its trail colour |
+| <img src="images/line-israel-trail.svg" width="120" alt="Magenta line with a black edge"> | Israel National Trail. Magenta on the map, looks purple on the watch. |
+| <img src="images/line-long-distance-green.svg" width="120" alt="Wide green line with a black edge"> | Other long-distance route, in its trail colour |
 | <img src="images/line-single.svg" width="120" alt="Dashed blue line"> | Mountain-bike singletrack, in its trail colour |
 | <img src="images/line-single-no-colour.svg" width="120" alt="Dashed brown line"> | Singletrack with no recorded colour |
 

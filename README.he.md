@@ -14,12 +14,12 @@
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="images/watch-overview.png" width="300" alt="מבט רחב על אזור בית אורן בכרמל"><br>מבט רחב על אזור בית אורן בכרמל</td>
+<td align="center" width="50%"><img src="images/watch-overview.png" width="300" alt="מבט רחב על אזור בית אורן בכרמל. הקו הסגול הרחב הוא שביל ישראל."><br>מבט רחב על אזור בית אורן בכרמל. הקו הסגול הרחב הוא שביל ישראל.</td>
 <td align="center" width="50%"><img src="images/watch-haifa.png" width="300" alt="שביל ואדיות חיפה, עם סמלי מים ושירותים"><br>שביל ואדיות חיפה, עם סמלי מים ושירותים</td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="images/watch-long-distance.png" width="300" alt="שביל ארוך בסגול ולידו שביל מסומן בכחול"><br>שביל ארוך בסגול ולידו שביל מסומן בכחול</td>
-<td align="center" width="50%"><img src="images/watch-singles.png" width="300" alt="שבילים מסומנים וסינגלים מקווקווים"><br>שבילים מסומנים וסינגלים מקווקווים</td>
+<td align="center" width="50%"><img src="images/watch-long-distance.png" width="300" alt="שביל ישראל בסגול ולידו שביל מסומן בכחול. הקווים המקווקווים הם סינגלים."><br>שביל ישראל בסגול ולידו שביל מסומן בכחול. הקווים המקווקווים הם סינגלים.</td>
+<td align="center" width="50%"><img src="images/watch-singles.png" width="300" alt="שבילים מסומנים בקו רציף וסינגלים בקו מקווקו"><br>שבילים מסומנים בקו רציף וסינגלים בקו מקווקו</td>
 </tr>
 </table>
 
@@ -28,8 +28,8 @@
 | במפה | משמעות |
 |---|---|
 | <img src="images/line-trail.svg" width="120" alt="קו אדום"> | שביל הליכה מסומן, בצבע הסימון שלו |
-| <img src="images/line-israel-trail.svg" width="120" alt="קו ורוד-סגול עם שוליים שחורים"> | שביל ישראל |
-| <img src="images/line-long-distance.svg" width="120" alt="קו סגול רחב עם שוליים שחורים"> | שביל ארוך אחר, בצבע הסימון שלו |
+| <img src="images/line-israel-trail.svg" width="120" alt="קו ורוד-סגול עם שוליים שחורים"> | שביל ישראל. במפה הצבע הוא מג׳נטה, ועל השעון הוא נראה סגול. |
+| <img src="images/line-long-distance-green.svg" width="120" alt="קו ירוק רחב עם שוליים שחורים"> | שביל ארוך אחר, בצבע הסימון שלו |
 | <img src="images/line-single.svg" width="120" alt="קו כחול מקווקו"> | סינגל לאופני הרים, בצבע הסימון שלו |
 | <img src="images/line-single-no-colour.svg" width="120" alt="קו חום מקווקו"> | סינגל שלא רשום לו צבע |
 
