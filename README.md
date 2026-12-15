@@ -1,25 +1,36 @@
 # Israel trail map for Garmin watches
 
+**[לקריאה בעברית](README.he.md)**
+
 A free map of Israel for Garmin watches that support maps. Marked trails are drawn in their own colours, and the whole country is in one file.
 
 **[Download the map](../../releases/latest/download/israel-trails-map.zip)** (54 MB)
 
-## מפת שבילים לשעוני גרמין
+## On the watch
 
-מפה חינמית של כל הארץ לשעוני גרמין שתומכים במפות. שבילים מסומנים מופיעים בצבע הסימון שלהם.
+Photos of the map on a Garmin Fenix.
 
-**[להורדת המפה](../../releases/latest/download/israel-trails-map.zip)**
-
-1. מחלצים את קובץ ה-ZIP.
-2. מחברים את השעון למחשב בכבל USB. ב-Mac צריך תוכנה כמו OpenMTP.
-3. מעתיקים את קובץ ה-`img` לתיקיית `GARMIN` בשעון.
-4. מנתקים את השעון ומפעילים את המפה בהגדרות המפה שלו. כדאי לכבות מפות אחרות שהותקנו ידנית.
+<table>
+<tr>
+<td align="center" width="50%"><img src="images/watch-overview.png" width="300" alt="Zoomed out around Beit Oren, Mount Carmel"><br>Zoomed out around Beit Oren, Mount Carmel</td>
+<td align="center" width="50%"><img src="images/watch-haifa.png" width="300" alt="Haifa Wadis Trail, with water and toilet symbols"><br>Haifa Wadis Trail, with water and toilet symbols</td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="images/watch-long-distance.png" width="300" alt="A long-distance route in purple with a marked blue trail"><br>A long-distance route in purple with a marked blue trail</td>
+<td align="center" width="50%"><img src="images/watch-singles.png" width="300" alt="Marked trails and dashed singletracks"><br>Marked trails and dashed singletracks</td>
+</tr>
+</table>
 
 ## What the map shows
 
-- Marked hiking trails in their trail colour
-- Long-distance routes as wide lines with a black edge. The Israel National Trail is magenta.
-- Mountain-bike singletracks as dashed lines. Brown dashes mean no colour is recorded.
+| On the map | Meaning |
+|---|---|
+| <img src="images/line-trail.svg" width="120" alt="Red line"> | Marked hiking trail, in its trail colour |
+| <img src="images/line-israel-trail.svg" width="120" alt="Magenta line with a black edge"> | Israel National Trail |
+| <img src="images/line-long-distance.svg" width="120" alt="Wide purple line with a black edge"> | Other long-distance route, in its trail colour |
+| <img src="images/line-single.svg" width="120" alt="Dashed blue line"> | Mountain-bike singletrack, in its trail colour |
+| <img src="images/line-single-no-colour.svg" width="120" alt="Dashed brown line"> | Singletrack with no recorded colour |
+
 - Contour lines every 20 m
 - Water, food, toilets, parking, viewpoints, shelters and bus stops
 - Names in English where available, otherwise in Hebrew
